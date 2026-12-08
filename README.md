@@ -55,7 +55,7 @@ The course has **58 English video lessons** plus a start video (A1-A2 English, s
 
 ▶️ **Full playlist on YouTube:** [https://www.youtube.com/playlist?list=PLHk6zascWKqA](https://www.youtube.com/playlist?list=PLHk6zascWKqA)
 
-**Start here:** [Lesson 0 · Free Quebec Construction Payroll Course (CCQ) with Sage 50: Start Here](https://youtu.be/o-_AhhoIK-k)
+**Start here:** [Lesson 0 · Free Quebec Construction Payroll Course (CCQ) with Sage 50: Start Here](https://youtu.be/_rN2YNZLZkM)
 
 **Part 0 · Meet the company**
 
@@ -148,6 +148,6 @@ The course has **58 English video lessons** plus a start video (A1-A2 English, s
 - **پوشهٔ `source-documents`:** ۷۵ سند ماه ژوئن (قبض، کارت ساعت، فیش حقوقی، چک، اطلاعیه).
 - **پوشهٔ `sage-data`:** فایل‌های پشتیبان Sage: فایل شروع، فایل بعد از ورود همهٔ اسناد ژوئن، و فایل پایان ماه برای مقایسه.
 
-**ویدیوها:** ۵۸ درس انگلیسی (زبان ساده، با زیرنویس). پلی‌لیست یوتیوب: https://www.youtube.com/playlist?list=PLHk6zascWKqA (اول درس ۰ را ببینید: https://youtu.be/o-_AhhoIK-k)
+**ویدیوها:** ۵۸ درس انگلیسی (زبان ساده، با زیرنویس). پلی‌لیست یوتیوب: https://www.youtube.com/playlist?list=PLHk6zascWKqA (اول درس ۰ را ببینید: https://youtu.be/_rN2YNZLZkM)
 
 **شروع کار:** فایل `0 - START` را دانلود کنید، در Sage با **File > Restore from Backup** باز کنید، بخش ۱ کتاب (قوانین) را بخوانید و بعد بخش ۲ را صفحه‌به‌صفحه با اسناد دنبال کنید.
