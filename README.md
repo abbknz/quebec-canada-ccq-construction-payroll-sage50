@@ -51,86 +51,89 @@ If you get stuck, restore the checkpoint before your problem and go on from ther
 
 ## Video lessons
 
-The course has **58 English video lessons** (A1-A2 English, step by step, with subtitles). One video for every topic of the book.
-The YouTube links will be added here.
+The course has **58 English video lessons** plus a start video (A1-A2 English, step by step, with subtitles). One video for every topic of the book.
+
+▶️ **Full playlist on YouTube:** [https://www.youtube.com/playlist?list=PLHk6zascWKqA](https://www.youtube.com/playlist?list=PLHk6zascWKqA)
+
+**Start here:** [Lesson 0 · Free Quebec Construction Payroll Course (CCQ) with Sage 50: Start Here](https://youtu.be/o-_AhhoIK-k)
 
 **Part 0 · Meet the company**
 
 | Lesson | Book section | Topic |
 |---|---|---|
-| 1 | 0.2 | Why Don't My Sage Payroll Numbers Match the Government Rates? |
-| 2 | 0.3 | Payroll Deduction Difference? Fix It with One Journal Entry |
-| 3 | 0.1 | Meet a Real Québec Renovation Company (Before You Do Its Books) |
+| 1 | 0.2 | [Why Don't My Sage Payroll Numbers Match the Government Rates?](https://youtu.be/QfT7s05YQw4) |
+| 2 | 0.3 | [Payroll Deduction Difference? Fix It with One Journal Entry](https://youtu.be/PvVDtPrEaNY) |
+| 3 | 0.1 | [Meet a Real Québec Renovation Company (Before You Do Its Books)](https://youtu.be/KqB4sVszinM) |
 
 **Part 1 · The world of Québec construction payroll (rules, with the official pages)**
 
 | Lesson | Book section | Topic |
 |---|---|---|
-| 4 | 1.1 | What Is the CCQ? Québec Construction Commission Explained from Zero |
-| 5 | 1.2 | Residential vs Commercial Construction in Québec: Why Your Pay Rate Changes |
-| 6 | 1.3 | What Is a Journeyman? Journeyman vs Apprentice vs Labourer |
-| 7 | 1.4 | How an Apprentice Carpenter Gets a Raise in Québec (the 4,000-Hour Rule) |
-| 8 | 1.5 | How to Find Official CCQ Wage Rates (CCQ Rate Tool, Step by Step) |
-| 9 | 1.6 | The CCQ 13%: Vacation Pay Explained (Why It's Not on the Cheque) |
-| 10 | 1.7 | CCQ Vacation and Holiday Dates 2026: How Construction Holidays Work |
-| 11 | 1.8 | CCQ Pension and MÉDIC Insurance on a Pay Stub, Explained |
-| 12 | 1.9 | Construction Union Dues in Québec: How Much and How They Are Calculated |
-| 13 | 1.10 | The CCQ Levy and Other Employer Contributions (AECQ, Training Fund) |
-| 14 | 1.11 | Taxable Benefit on a Québec Pay Stub: Money You Never Get but Pay Tax On |
-| 15 | 1.12 | Safety Equipment Indemnity: The Non-Taxable Line on a CCQ Pay |
-| 16 | 1.13 | What Is QPIP on My Pay Stub? (and QPP, EI) |
-| 17 | 1.13 | Federal Tax vs Québec Tax: Why Québec Workers See Two Income Taxes |
-| 18 | 1.14 | The Real Cost of an Employee in Québec (FSS, CNESST, Employer QPP) |
-| 19 | 1.14 | What Is the FSS in Québec? Health Services Fund in Plain English |
-| 20 | 1.14 | CNESST Rate for Construction: How to Find Your Unit and Rate |
-| 21 | 1.15 | How to Read a Québec Construction Pay Stub, Line by Line |
-| 22 | 1.15 | Gross Pay to Net Pay: Calculate a Real Construction Pay by Hand |
-| 23 | 1.16 | Overtime Rules in Québec Construction: Time and a Half Explained |
-| 24 | 1.16 | Overtime Meal Allowance: Is It Taxable in Canada? |
-| 25 | 1.17 | Rain Day in Construction: When Does the Worker Get Paid? |
-| 26 | 1.18 | CCQ Working Hours: Can You Make Up a Rain Day on Saturday? |
-| 27 | 1.19 | June 24 Holiday in Québec: What Changes for Payroll |
-| 28 | 1.20 | Subcontractor vs Employee in Québec Construction |
-| 29 | 1.20 | How to Check an RBQ Licence Before You Pay a Contractor |
-| 30 | 1.20 | T5018 Explained: Reporting Payments to Subcontractors |
-| 31 | 1.20 | Revenu Québec Attestation: The 25,000 $ Rule for Contractors |
+| 4 | 1.1 | [What Is the CCQ? Québec Construction Commission Explained from Zero](https://youtu.be/vmB6rC0orLk) |
+| 5 | 1.2 | [Residential vs Commercial Construction in Québec: Why Your Pay Rate Changes](https://youtu.be/VYHbTyTWpbQ) |
+| 6 | 1.3 | [What Is a Journeyman? Journeyman vs Apprentice vs Labourer](https://youtu.be/1WD84wTxrjU) |
+| 7 | 1.4 | [How an Apprentice Carpenter Gets a Raise in Québec (the 4,000-Hour Rule)](https://youtu.be/8mVU81Pc9tQ) |
+| 8 | 1.5 | [How to Find Official CCQ Wage Rates (CCQ Rate Tool, Step by Step)](https://youtu.be/43BImI68E9Y) |
+| 9 | 1.6 | [The CCQ 13%: Vacation Pay Explained (Why It's Not on the Cheque)](https://youtu.be/CDqol9o4ag0) |
+| 10 | 1.7 | [CCQ Vacation and Holiday Dates 2026: How Construction Holidays Work](https://youtu.be/oCu860mPCPY) |
+| 11 | 1.8 | [CCQ Pension and MÉDIC Insurance on a Pay Stub, Explained](https://youtu.be/S3hgy2GsqbQ) |
+| 12 | 1.9 | [Construction Union Dues in Québec: How Much and How They Are Calculated](https://youtu.be/XjvLIKbkhvk) |
+| 13 | 1.10 | [The CCQ Levy and Other Employer Contributions (AECQ, Training Fund)](https://youtu.be/Ktuirc_a7nw) |
+| 14 | 1.11 | [Taxable Benefit on a Québec Pay Stub: Money You Never Get but Pay Tax On](https://youtu.be/3XeRcZhySbE) |
+| 15 | 1.12 | [Safety Equipment Indemnity: The Non-Taxable Line on a CCQ Pay](https://youtu.be/XX0XQ9cOxxw) |
+| 16 | 1.13 | [What Is QPIP on My Pay Stub? (and QPP, EI)](https://youtu.be/HRP5q3Pwq5g) |
+| 17 | 1.13 | [Federal Tax vs Québec Tax: Why Québec Workers See Two Income Taxes](https://youtu.be/kqL0Oipw7jE) |
+| 18 | 1.14 | [The Real Cost of an Employee in Québec (FSS, CNESST, Employer QPP)](https://youtu.be/kZumQ_GmKXw) |
+| 19 | 1.14 | [What Is the FSS in Québec? Health Services Fund in Plain English](https://youtu.be/8nl2qM4YWsE) |
+| 20 | 1.14 | [CNESST Rate for Construction: How to Find Your Unit and Rate](https://youtu.be/8Q4h0EKKtfA) |
+| 21 | 1.15 | [How to Read a Québec Construction Pay Stub, Line by Line](https://youtu.be/EZIcF25wQQE) |
+| 22 | 1.15 | [Gross Pay to Net Pay: Calculate a Real Construction Pay by Hand](https://youtu.be/XSL7pjsXB8o) |
+| 23 | 1.16 | [Overtime Rules in Québec Construction: Time and a Half Explained](https://youtu.be/Cv6OkAlHqwA) |
+| 24 | 1.16 | [Overtime Meal Allowance: Is It Taxable in Canada?](https://youtu.be/bIlLWbRoZS8) |
+| 25 | 1.17 | [Rain Day in Construction: When Does the Worker Get Paid?](https://youtu.be/sViZkQYiFDg) |
+| 26 | 1.18 | [CCQ Working Hours: Can You Make Up a Rain Day on Saturday?](https://youtu.be/V_Rg-prTYTo) |
+| 27 | 1.19 | [June 24 Holiday in Québec: What Changes for Payroll](https://youtu.be/95Tlf7M5y_M) |
+| 28 | 1.20 | [Subcontractor vs Employee in Québec Construction](https://youtu.be/5k-DqIR5VNk) |
+| 29 | 1.20 | [How to Check an RBQ Licence Before You Pay a Contractor](https://youtu.be/rmb-IkXTMqw) |
+| 30 | 1.20 | [T5018 Explained: Reporting Payments to Subcontractors](https://youtu.be/hM6obzx4_ms) |
+| 31 | 1.20 | [Revenu Québec Attestation: The 25,000 $ Rule for Contractors](https://youtu.be/9F_CRtJBtgA) |
 
 **Part 2 · June in Sage, document by document**
 
 | Lesson | Book section | Topic |
 |---|---|---|
-| 32 | 2.1 | Restore a Sage 50 Backup and Start a New Month |
-| 33 | 2.2 | Post-Dated Cheque: How to Record It (Rent Example) |
-| 34 | 2.3 | GST and QST on a Supplier Bill: Enter a Québec Purchase Invoice |
-| 35 | 2.3 | Charging Costs to a Job: Projects in Sage 50 |
-| 36 | 2.4 | Enter a Weekly Construction Payroll in Sage 50 (Paycheques Journal) |
-| 37 | 2.4 | Construction Time Sheet: From Paper to Payroll |
-| 38 | 2.4 | Pay by Cheque or Direct Deposit? How Payroll Payment Works in Canada |
-| 39 | 2.5 | Paying Suppliers: Accounts Payable Payment Run on Friday |
-| 40 | 2.6 | Interac e-Transfer from a Customer: How to Record It |
-| 41 | 2.7 | Rain, Overtime and a Saturday: Reading a Messy Time Sheet |
-| 42 | 2.8 | Overtime Pay Calculation in Sage 50: Time and a Half + Meal Allowance |
-| 43 | 2.9 | Change an Employee's Pay Rate in Sage 50 (Apprentice Promotion) |
-| 44 | 2.10 | CCQ Monthly Report: What It Is and How the Employer Pays It |
-| 45 | 2.11 | Revenu Québec Source Deductions Remittance (Step by Step) |
-| 46 | 2.12 | PD7A Explained: Paying Source Deductions to the Receiver General |
-| 47 | 2.12 | Sage 50 Payroll Remittance Report: Find What You Owe |
-| 48 | 2.13 | Truck Loan Payment: Split Principal and Interest |
-| 49 | 2.14 | Final Invoice on a Construction Contract (Progress Billing) |
-| 50 | 2.15 | Entering a Subcontractor Bill and Tracking It for T5018 in Sage 50 |
-| 51 | 2.16 | Customer Cheque and Bank Deposit |
-| 52 | 2.17 | Time and Materials Invoice: Billing Labour + Materials to a Landlord |
+| 32 | 2.1 | [Restore a Sage 50 Backup and Start a New Month](https://youtu.be/KAdWcl9JoGw) |
+| 33 | 2.2 | [Post-Dated Cheque: How to Record It (Rent Example)](https://youtu.be/zOjuV2KphdA) |
+| 34 | 2.3 | [GST and QST on a Supplier Bill: Enter a Québec Purchase Invoice](https://youtu.be/VD_4ZHzA64U) |
+| 35 | 2.3 | [Charging Costs to a Job: Projects in Sage 50](https://youtu.be/0eGaIlvmmdY) |
+| 36 | 2.4 | [Enter a Weekly Construction Payroll in Sage 50 (Paycheques Journal)](https://youtu.be/kXOjyeGC5mQ) |
+| 37 | 2.4 | [Construction Time Sheet: From Paper to Payroll](https://youtu.be/wp3m73hnb0s) |
+| 38 | 2.4 | [Pay by Cheque or Direct Deposit? How Payroll Payment Works in Canada](https://youtu.be/m9v74pMDNRI) |
+| 39 | 2.5 | [Paying Suppliers: Accounts Payable Payment Run on Friday](https://youtu.be/49bhWbSAmz8) |
+| 40 | 2.6 | [Interac e-Transfer from a Customer: How to Record It](https://youtu.be/0Sg_pOzKg8w) |
+| 41 | 2.7 | [Rain, Overtime and a Saturday: Reading a Messy Time Sheet](https://youtu.be/_2XB0RxpUzE) |
+| 42 | 2.8 | [Overtime Pay Calculation in Sage 50: Time and a Half + Meal Allowance](https://youtu.be/aeCQaRpBkuA) |
+| 43 | 2.9 | [Change an Employee's Pay Rate in Sage 50 (Apprentice Promotion)](https://youtu.be/qixMHqlOwEM) |
+| 44 | 2.10 | [CCQ Monthly Report: What It Is and How the Employer Pays It](https://youtu.be/mx6pysrloZg) |
+| 45 | 2.11 | [Revenu Québec Source Deductions Remittance (Step by Step)](https://youtu.be/B4nD3XtI_As) |
+| 46 | 2.12 | [PD7A Explained: Paying Source Deductions to the Receiver General](https://youtu.be/-3BYiyEERy8) |
+| 47 | 2.12 | [Sage 50 Payroll Remittance Report: Find What You Owe](https://youtu.be/5BxbQORSVbw) |
+| 48 | 2.13 | [Truck Loan Payment: Split Principal and Interest](https://youtu.be/BHe9ayVMpek) |
+| 49 | 2.14 | [Final Invoice on a Construction Contract (Progress Billing)](https://youtu.be/Mk9kGbP94GQ) |
+| 50 | 2.15 | [Entering a Subcontractor Bill and Tracking It for T5018 in Sage 50](https://youtu.be/X6H0PPj_TmU) |
+| 51 | 2.16 | [Customer Cheque and Bank Deposit](https://youtu.be/EQcZRu2UMEA) |
+| 52 | 2.17 | [Time and Materials Invoice: Billing Labour + Materials to a Landlord](https://youtu.be/TKf08jCGUY0) |
 
 **Part 3 · Close June**
 
 | Lesson | Book section | Topic |
 |---|---|---|
-| 53 | 3.1 | Bank Reconciliation with Outstanding Cheques in Sage 50 |
-| 54 | 3.2 | Trial Balance: Read It and Check It in 5 Minutes |
-| 55 | 3.3 | Month-End Payroll Checklist for a Québec Construction Company |
-| 56 | 3.4 | Is This Job Profitable? Project Report in Sage 50 |
-| 57 | 3.5 | Accounts Receivable and Payable Aging at Month End |
-| 58 | 3.6 | Back Up Sage 50 and Get Ready for Next Month |
+| 53 | 3.1 | [Bank Reconciliation with Outstanding Cheques in Sage 50](https://youtu.be/FJKt0hZHIh4) |
+| 54 | 3.2 | [Trial Balance: Read It and Check It in 5 Minutes](https://youtu.be/B0xUOv3YaKg) |
+| 55 | 3.3 | [Month-End Payroll Checklist for a Québec Construction Company](https://youtu.be/uvP-OtebrpQ) |
+| 56 | 3.4 | [Is This Job Profitable? Project Report in Sage 50](https://youtu.be/5COFSLtLb98) |
+| 57 | 3.5 | [Accounts Receivable and Payable Aging at Month End](https://youtu.be/kJNubr8lTJc) |
+| 58 | 3.6 | [Back Up Sage 50 and Get Ready for Next Month](https://youtu.be/7kD9f_v6pfk) |
 
 ---
 
@@ -145,6 +148,6 @@ The YouTube links will be added here.
 - **پوشهٔ `source-documents`:** ۷۵ سند ماه ژوئن (قبض، کارت ساعت، فیش حقوقی، چک، اطلاعیه).
 - **پوشهٔ `sage-data`:** فایل‌های پشتیبان Sage: فایل شروع، فایل بعد از ورود همهٔ اسناد ژوئن، و فایل پایان ماه برای مقایسه.
 
-**ویدیوها:** ۵۸ درس انگلیسی (زبان ساده، با زیرنویس). لینک‌های یوتیوب بعداً اینجا اضافه می‌شود.
+**ویدیوها:** ۵۸ درس انگلیسی (زبان ساده، با زیرنویس). پلی‌لیست یوتیوب: https://www.youtube.com/playlist?list=PLHk6zascWKqA (اول درس ۰ را ببینید: https://youtu.be/o-_AhhoIK-k)
 
 **شروع کار:** فایل `0 - START` را دانلود کنید، در Sage با **File > Restore from Backup** باز کنید، بخش ۱ کتاب (قوانین) را بخوانید و بعد بخش ۲ را صفحه‌به‌صفحه با اسناد دنبال کنید.
